@@ -1,0 +1,229 @@
+[
+ {
+  "ville": "saumur",
+  "titre": "Saumur au fil de la Loire",
+  "mode": "à pied",
+  "etapes": [
+   {
+    "id": "ile-offard",
+    "note": "L'ancienne entrée de la ville"
+   },
+   {
+    "id": "pont-cessart",
+    "note": "Le grand chantier du XVIIIe siècle"
+   },
+   {
+    "id": "theatre",
+    "note": "La vitrine du Second Empire"
+   },
+   {
+    "id": "hotel-de-ville",
+    "note": "Une tour du rempart devenue mairie"
+   },
+   {
+    "id": "saint-pierre",
+    "note": "Le cœur du vieux quartier"
+   },
+   {
+    "id": "chateau",
+    "note": "La montée vers la forteresse"
+   }
+  ]
+ },
+ {
+  "ville": "saumur",
+  "titre": "Le coteau et les sanctuaires",
+  "mode": "à pied",
+  "etapes": [
+   {
+    "id": "chateau",
+    "note": "Le point de départ, en haut du coteau"
+   },
+   {
+    "id": "nantilly",
+    "note": "La grande église romane du premier bourg"
+   },
+   {
+    "id": "ardilliers",
+    "note": "Le grand dôme au bord de la Loire"
+   }
+  ]
+ },
+ {
+  "ville": "saumur",
+  "titre": "Saumur à cheval",
+  "mode": "à pied, puis en voiture ou à vélo",
+  "etapes": [
+   {
+    "id": "ecole-cavalerie",
+    "note": "Le berceau du Cadre noir"
+   },
+   {
+    "id": "musee-blindes",
+    "note": "La suite mécanique de la cavalerie"
+   },
+   {
+    "id": "cadre-noir",
+    "note": "L'école nationale d'équitation, hors du centre"
+   },
+   {
+    "id": "dolmen-bagneux",
+    "note": "Un détour de cinq mille ans, sur le retour"
+   }
+  ]
+ },
+ {
+  "ville": "paris",
+  "titre": "L’île de la Cité, des rois à la cathédrale",
+  "mode": "à pied",
+  "etapes": [
+   {
+    "id": "w53574164",
+    "note": "Le plus ancien pont de Paris encore debout"
+   },
+   {
+    "id": "n910390736",
+    "note": "Le palais des rois devenu prison"
+   },
+   {
+    "id": "r3344870",
+    "note": "L’écrin de vitraux de Saint Louis"
+   },
+   {
+    "id": "w201611261",
+    "note": "La cathédrale rouverte en décembre 2024"
+   }
+  ]
+ },
+ {
+  "ville": "paris",
+  "titre": "De l’Arc de triomphe à la tour Eiffel",
+  "mode": "à pied",
+  "etapes": [
+   {
+    "id": "w226413508",
+    "note": "La tombe du Soldat inconnu, sous la voûte"
+   },
+   {
+    "id": "w432819047",
+    "note": "La plus grande place de Paris, dessinée pour Louis XV"
+   },
+   {
+    "id": "w183620685",
+    "note": "Un pont de fête, d’une seule arche"
+   },
+   {
+    "id": "r1463538",
+    "note": "L’hôtel des soldats de Louis XIV, et Napoléon sous le dôme"
+   },
+   {
+    "id": "w5013364",
+    "note": "Le symbole contesté avant même d’exister"
+   }
+  ]
+ },
+ {
+  "ville": "paris",
+  "titre": "De la place des Vosges à l’Opéra",
+  "mode": "à pied",
+  "etapes": [
+   {
+    "id": "n14080384533",
+    "note": "La plus ancienne place de Paris"
+   },
+   {
+    "id": "w55503397",
+    "note": "Fermé pour travaux : ses tuyaux se regardent de la rue"
+   },
+   {
+    "id": "r3262297",
+    "note": "La forteresse devenue palais, puis musée"
+   },
+   {
+    "id": "r3300400",
+    "note": "Là où Louis XIV a vécu enfant"
+   },
+   {
+    "id": "w54175774",
+    "note": "La place de la haute joaillerie"
+   },
+   {
+    "id": "w54667456",
+    "note": "Le grand opéra du Second Empire"
+   }
+  ]
+ },
+ {
+  "ville": "paris",
+  "titre": "La rive gauche, du Panthéon à Orsay",
+  "mode": "à pied",
+  "etapes": [
+   {
+    "id": "w16407465",
+    "note": "L’église devenue le tombeau des grands hommes"
+   },
+   {
+    "id": "r975955",
+    "note": "Le palais de Marie de Médicis, aujourd’hui le Sénat"
+   },
+   {
+    "id": "w63178753",
+    "note": "La gare de 1900 devenue musée"
+   }
+  ]
+ },
+ {
+  "ville": "nantes",
+  "titre": "Du jardin des Plantes à la tour LU",
+  "mode": "à pied",
+  "etapes": [
+   {
+    "id": "w142340626",
+    "note": "Des plantes rares, en face de la gare"
+   },
+   {
+    "id": "w28379422",
+    "note": "Une cathédrale bâtie en 457 ans"
+   },
+   {
+    "id": "r6808838",
+    "note": "La forteresse des derniers ducs de Bretagne"
+   },
+   {
+    "id": "le-lieu-unique",
+    "note": "L’ancienne usine des biscuits LU"
+   }
+  ]
+ },
+ {
+  "ville": "nantes",
+  "titre": "De Saint-Nicolas aux Machines de l’île",
+  "mode": "à pied",
+  "etapes": [
+   {
+    "id": "w308785798",
+    "note": "Un clocher de 100 mètres"
+   },
+   {
+    "id": "r4016610",
+    "note": "La galerie qui a ruiné celui qui l’a voulue"
+   },
+   {
+    "id": "w28770310",
+    "note": "L’opéra de Nantes"
+   },
+   {
+    "id": "n1087294278",
+    "note": "La brasserie Art nouveau, juste en face"
+   },
+   {
+    "id": "r3878573",
+    "note": "La mémoire de la traite, au bord de la Loire"
+   },
+   {
+    "id": "r19549851",
+    "note": "L’éléphant de 12 mètres, dans d’anciens chantiers navals"
+   }
+  ]
+ }
+]

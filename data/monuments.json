@@ -1,0 +1,793 @@
+[
+ {
+  "id": "chateau",
+  "nom": "Château de Saumur",
+  "type": "Château",
+  "epoque": "Xe – XVIIe siècle",
+  "verifie": true,
+  "resume": "Forteresse des comtes d'Anjou devenue château-palais, posée sur un éperon rocheux au-dessus de la Loire. Tour à tour résidence des ducs, place forte protestante, prison et dépôt d'armes, c'est aujourd'hui le musée de la ville.",
+  "histoire": [
+   "Une première forteresse est élevée ici au Xe siècle par les comtes de Blois. En 1026, Foulques Nerra, comte d'Anjou, la prend et l'incendie : Saumur devient angevine, puis passe aux Plantagenêts.",
+   "En 1203, Saumur est rattachée au domaine du roi. Au début du XIIIe siècle, une enceinte flanquée de quatre tours rondes entoure le vieux donjon ; on l'attribue le plus souvent au règne de Saint Louis, avant 1230. À partir de 1367, le duc Louis Ier d'Anjou, frère du roi Charles V, transforme cette forteresse en château-palais. Le roi René l'embellit encore au siècle suivant.",
+   "En 1589, Philippe Duplessis-Mornay, conseiller du futur Henri IV, devient gouverneur de Saumur, qui vient d'être confiée aux protestants comme place de sûreté. Il fait élever autour du château l'enceinte bastionnée que l'on voit toujours.",
+   "De la fin du XVIIe siècle à la Révolution, le château sert aussi de prison : on y enferme sans jugement, sur simple lettre du roi, puis on y garde des prisonniers de guerre, surtout des marins britanniques. Devenu dépôt d'armes et de munitions en 1814, il est quitté par les soldats en 1889. La Ville l'achète en 1906 et y ouvre son musée en 1912."
+  ],
+  "architecture": [
+   "Les bases rondes des tours datent du XIIIe siècle. Leurs parties hautes, à pans coupés, ont été ajoutées au XIVe siècle, quand la forteresse est devenue un palais.",
+   "Le château avait quatre ailes autour de sa cour. L'une d'elles, à l'ouest, s'est écroulée au XVIIe siècle et n'a pas été rebâtie.",
+   "L'enceinte bastionnée de Duplessis-Mornay, achevée en 1646 par le front nord, annonce avec plusieurs décennies d'avance les fortifications de Vauban.",
+   "Dans l'aile sud, un escalier à double vis du XIVe siècle est une vraie rareté."
+  ],
+  "anecdotes": [
+   "Le château figure dans les Très Riches Heures du duc de Berry, à la page du mois de septembre : on y voit les vendanges au pied de ses tours, coiffées de girouettes à fleurs de lys.",
+   "Le 22 avril 2001, une partie du rempart nord s'est effondrée au-dessus des maisons. Il a fallu consolider le sous-sol et rebâtir le rempart : le chantier s'est achevé en 2007.",
+   "Après la Révolution, le château était en si mauvais état qu'on allait le démolir. Napoléon l'a sauvé pour en faire une prison d'État, qui n'a presque pas servi."
+  ],
+  "chronologie": [
+   {
+    "date": "Xe s.",
+    "texte": "Première forteresse des comtes de Blois."
+   },
+   {
+    "date": "1026",
+    "texte": "Prise par Foulques Nerra, comte d'Anjou."
+   },
+   {
+    "date": "1203",
+    "texte": "Saumur passe au roi de France."
+   },
+   {
+    "date": "avant 1230",
+    "texte": "Enceinte à quatre tours rondes."
+   },
+   {
+    "date": "1367",
+    "texte": "Louis Ier d'Anjou commence le château-palais."
+   },
+   {
+    "date": "1589",
+    "texte": "Duplessis-Mornay gouverneur ; enceinte bastionnée."
+   },
+   {
+    "date": "1862",
+    "texte": "Classement comme monument historique."
+   },
+   {
+    "date": "1906",
+    "texte": "Achat par la Ville ; le musée ouvre en 1912."
+   },
+   {
+    "date": "2001",
+    "texte": "Effondrement d'une partie du rempart nord, rebâti en 2007."
+   }
+  ],
+  "a_reperer": [
+   "Les tours : cherche le passage du rond aux pans coupés.",
+   "Les girouettes et les toits pointus : compare avec la miniature des Très Riches Heures.",
+   "Les pointes de l'enceinte bastionnée, bien visibles de l'extérieur.",
+   "Au musée : la collection de céramiques du comte Lair, et des tapisseries venues de l'église de Nantilly."
+  ],
+  "sources": [
+   {
+    "titre": "Château de Saumur — histoire (site officiel)",
+    "url": "https://chateau-saumur.fr/en/discover/history"
+   },
+   {
+    "titre": "Ville de Saumur — parcours « Ville close »",
+    "url": "https://www.ville-saumur.fr/images/pdf/activite/ville_dart_histoire/ProgrammeParcoursVilleClose.pdf"
+   },
+   {
+    "titre": "Ville de Saumur — les musées de Saumur",
+    "url": "https://www.ville-saumur.fr/images/pdf/activite/ville_dart_histoire/Depliant_Musees_de_Saumur.pdf"
+   },
+   {
+    "titre": "Ministère de la Culture — base Mérimée, château de Saumur",
+    "url": "https://pop.culture.gouv.fr/notice/merimee/IA00031763"
+   },
+   {
+    "titre": "Wikipédia — Château de Saumur",
+    "url": "https://fr.wikipedia.org/wiki/Ch%C3%A2teau_de_Saumur"
+   }
+  ],
+  "epoque_img": ""
+ },
+ {
+  "id": "pont-cessart",
+  "nom": "Pont Cessart",
+  "type": "Pont",
+  "epoque": "XVIIIe siècle",
+  "verifie": true,
+  "resume": "Le grand pont de pierre de Saumur, long d'environ 277 mètres, porte le nom de l'ingénieur qui en a mené le chantier. Il relie le centre à l'île d'Offard.",
+  "histoire": [
+   "Dès 1744, l'ingénieur Jean-Baptiste de Voglie propose de remplacer les vieux ponts de Saumur. Le projet est approuvé en 1754 et le chantier s'ouvre en 1756, conduit par Louis-Alexandre de Cessart. Son successeur, François-Michel Lecreulx, l'achève en 1768. D'autres sources font durer les travaux jusqu'en 1770.",
+   "Le nouveau pont déplace l'entrée de la ville : le pont médiéval, situé un peu en amont, est démoli après son ouverture.",
+   "Coupé en juin 1940 par la destruction de deux arches, puis bombardé en 1944, le pont est reconstruit à l'identique et rouvert en 1948."
+  ],
+  "architecture": [
+   "Douze arches de 19,50 mètres, larges et basses : c'est le premier pont de la Loire à tablier droit. Avant lui, les ponts montaient en dos d'âne.",
+   "La chaussée est bordée de trottoirs réservés aux piétons : selon la Ville, c'est une première en France.",
+   "Le chantier est resté célèbre pour ses fondations : les piles ont été bâties dans de grands caissons étanches, sur des pieux sciés sous l'eau par une machine inventée pour l'occasion."
+  ],
+  "anecdotes": [
+   "Le 19 juin 1940, les élèves de l'École de cavalerie, les « cadets de Saumur », défendent les ponts contre l'armée allemande. Le pont Napoléon saute peu après minuit : il s'appelle aujourd'hui le pont des Cadets."
+  ],
+  "chronologie": [
+   {
+    "date": "1744",
+    "texte": "Voglie propose un nouveau pont."
+   },
+   {
+    "date": "1754",
+    "texte": "Le projet est approuvé."
+   },
+   {
+    "date": "1756",
+    "texte": "Début du chantier."
+   },
+   {
+    "date": "1768",
+    "texte": "Fin du pont (1770 selon d'autres sources) ; l'ancien pont est ensuite détruit."
+   },
+   {
+    "date": "1940",
+    "texte": "Deux arches détruites pendant la bataille des cadets."
+   },
+   {
+    "date": "1948",
+    "texte": "Réouverture du pont reconstruit à l'identique."
+   }
+  ],
+  "a_reperer": [
+   "La ligne droite du tablier, d'une rive à l'autre.",
+   "Compte les arches : il y en a douze, toutes de la même largeur."
+  ],
+  "sources": [
+   {
+    "titre": "Ville de Saumur — parcours « Ville close »",
+    "url": "https://www.ville-saumur.fr/images/pdf/activite/ville_dart_histoire/ProgrammeParcoursVilleClose.pdf"
+   },
+   {
+    "titre": "Ville de Saumur — la reconstruction des Ponts",
+    "url": "https://www.ville-saumur.fr/images/pdf/activite/ville_dart_histoire/3volets-LesPonts.pdf"
+   },
+   {
+    "titre": "Ville de Saumur — la bataille des Cadets",
+    "url": "https://www.ville-saumur.fr/images/pages/2020/Patrimoine_architectural/brochure_Cadets_saumur_9_juin_2020.pdf"
+   },
+   {
+    "titre": "Wikipédia — Pont Cessart",
+    "url": "https://fr.wikipedia.org/wiki/Pont_Cessart"
+   }
+  ],
+  "epoque_img": ""
+ },
+ {
+  "id": "theatre",
+  "nom": "Théâtre Le Dôme",
+  "type": "Théâtre",
+  "epoque": "1864 – 1866",
+  "verifie": true,
+  "resume": "Le théâtre municipal de Saumur, bâti face à la Loire à l'entrée du pont Cessart. Restaurée, sa salle à l'italienne a rouvert en 2014.",
+  "histoire": [
+   "Une première salle est construite ici entre 1785 et 1788. Démolie en 1863, elle laisse la place à l'édifice actuel, bâti de 1864 à 1866 par l'architecte saumurois Charles Joly-Leterme.",
+   "Le théâtre termine le grand front de monuments que la ville aligne au bord de la Loire depuis le XVIIIe siècle.",
+   "Une longue restauration, de 2008 à 2014, lui a rendu son décor et a installé un auditorium sous le dôme."
+  ],
+  "architecture": [
+   "Les façades portent de grandes colonnades corinthiennes. Elles s'inspirent du style Louis XVI, et surtout du Grand Théâtre de Bordeaux.",
+   "La salle à l'italienne compte aujourd'hui 423 places ; elle en avait 860 au XIXe siècle. Ses décors peints, sculptés et moulurés sont protégés au titre des monuments historiques depuis 2012."
+  ],
+  "anecdotes": [
+   "Le plafond a été repeint en 1941 par René Rabault, futur créateur du Festival d'Anjou. Il y a représenté l'Opéra, la Tragédie, la Comédie et la Danse.",
+   "Joly-Leterme travaille alors sur deux chantiers voisins : il vient d'agrandir l'hôtel de ville quand il commence le théâtre."
+  ],
+  "chronologie": [
+   {
+    "date": "1788",
+    "texte": "Ouverture de la première salle."
+   },
+   {
+    "date": "1863",
+    "texte": "Démolition de l'ancien théâtre."
+   },
+   {
+    "date": "1864",
+    "texte": "Début du chantier de Joly-Leterme."
+   },
+   {
+    "date": "1866",
+    "texte": "Inauguration du théâtre actuel."
+   },
+   {
+    "date": "1941",
+    "texte": "René Rabault repeint le plafond."
+   },
+   {
+    "date": "2014",
+    "texte": "Réouverture après six ans de restauration."
+   }
+  ],
+  "a_reperer": [
+   "La colonnade corinthienne : cherche les feuilles d'acanthe en haut des colonnes.",
+   "La terrasse de 900 mètres carrés, en haut du bâtiment.",
+   "Si tu peux entrer : les quatre figures du plafond."
+  ],
+  "sources": [
+   {
+    "titre": "Théâtre Le Dôme — histoire du Dôme",
+    "url": "https://theatreledome.saumurvaldeloire.fr/wp-content/uploads/2026/09/tp_histoire_du_dome.pdf"
+   },
+   {
+    "titre": "Monumentum — Théâtre à Saumur",
+    "url": "https://monumentum.fr/monument-historique/pa49000088/saumur-theatre"
+   },
+   {
+    "titre": "Ville de Saumur — parcours « Ville close »",
+    "url": "https://www.ville-saumur.fr/images/pdf/activite/ville_dart_histoire/ProgrammeParcoursVilleClose.pdf"
+   }
+  ],
+  "epoque_img": ""
+ },
+ {
+  "id": "hotel-de-ville",
+  "nom": "Hôtel de ville de Saumur",
+  "type": "Hôtel de ville",
+  "epoque": "XVe – XIXe siècle",
+  "verifie": true,
+  "resume": "Un ancien ouvrage fortifié du rempart, face à la Loire, devenu maison commune. C'est probablement le plus ancien hôtel de ville du Val de Loire.",
+  "histoire": [
+   "À l'origine, c'est une tour de l'enceinte. Elle garde le pont médiéval, qui mène à la principale porte de la ville, la porte de la Tonnelle. Sa construction commence au tournant des XIVe et XVe siècles.",
+   "La tour est presque entièrement rebâtie entre la fin du XVe et le début du XVIe siècle, pour montrer le prestige et la puissance de la ville. Le corps municipal occupe les lieux depuis au moins le XVe siècle.",
+   "Au XIXe siècle, l'architecte Charles Joly-Leterme ajoute une grande aile, construite de 1858 à 1863."
+  ],
+  "architecture": [
+   "Côté Loire, la partie ancienne ressemble à une petite forteresse : deux tourelles à pans coupés, une ligne de créneaux, un chemin de ronde sur mâchicoulis. Le mur y atteint près de cinq mètres d'épaisseur.",
+   "Deux ouvertures pour de petits canons protégeaient l'accès au pont."
+  ],
+  "anecdotes": [
+   "Philippe Duplessis-Mornay, gouverneur protestant de Saumur, a habité ici de 1589 à 1596.",
+   "Le pont que gardait la tour a été détruit après l'ouverture du pont Cessart, en 1768 : la mairie fortifiée s'est retrouvée à surveiller un pont qui n'existait plus."
+  ],
+  "chronologie": [
+   {
+    "date": "v. 1400",
+    "texte": "Début de la tour, sur l'enceinte."
+   },
+   {
+    "date": "v. 1500",
+    "texte": "Reconstruction presque complète."
+   },
+   {
+    "date": "1589",
+    "texte": "Duplessis-Mornay s'y installe, jusqu'en 1596."
+   },
+   {
+    "date": "1858",
+    "texte": "Joly-Leterme commence la nouvelle aile."
+   },
+   {
+    "date": "1903",
+    "texte": "Classement comme monument historique."
+   }
+  ],
+  "a_reperer": [
+   "Les deux tourelles d'angle : leur forme rappelle les tours du château.",
+   "Sous le chemin de ronde, les petits panneaux décorés à trois lobes.",
+   "La girouette aux cinq grues.",
+   "La différence entre la partie ancienne, massive, et l'aile du XIXe siècle."
+  ],
+  "sources": [
+   {
+    "titre": "Ville de Saumur — Focus : l'hôtel de ville",
+    "url": "https://www.ville-saumur.fr/images/FOCUS_2018_hotel_de_ville.pdf"
+   }
+  ],
+  "epoque_img": ""
+ },
+ {
+  "id": "ardilliers",
+  "nom": "Chapelle Notre-Dame des Ardilliers",
+  "type": "Chapelle royale",
+  "epoque": "XVIe – XVIIe siècle",
+  "verifie": true,
+  "resume": "Un grand sanctuaire de pèlerinage au bord de la Loire, coiffé d'une vaste rotonde à coupole. C'est l'un des ensembles du XVIIe siècle les plus prestigieux du Val de Loire.",
+  "histoire": [
+   "Tout part d'une trouvaille : en 1454, un paysan qui bêche son champ découvre une petite statue de la Vierge portant le Christ mort. Près de là coule une source réputée bienfaisante, sur un sol d'argile, « ardille » : le lieu devient les Ardilliers, et les pèlerins affluent.",
+   "Une chapelle est construite de 1534 à 1553. En 1614, le sanctuaire est confié aux pères de l'Oratoire. Louis XIII en fait une chapelle royale : face à Saumur, place de sûreté protestante, l'Église veut en faire le fer de lance de la reconquête catholique.",
+   "La rotonde est bâtie en deux temps : le premier niveau de 1655 à 1659, puis le tambour et la coupole de 1690 à 1696."
+  ],
+  "architecture": [
+   "Dehors, la base de la rotonde est carrée ; dedans, c'est un cylindre à huit grandes arcades, dont quatre ouvrent sur des chapelles. La coupole monte à 27 mètres : avant les Invalides, c'était la rotonde la plus haute et la plus vaste du royaume.",
+   "Sur la frise, une inscription de 1695 en lettres de cuivre célèbre Louis XIV. Il n'en reste qu'une partie."
+  ],
+  "anecdotes": [
+   "Le cardinal de Richelieu a fait ajouter une chapelle entre 1634 et 1636. Sa sœur, la maréchale de Brézé, y a été enterrée.",
+   "En juin 1940, les bombardements détruisent les charpentes et la voûte s'effondre. La restauration dure de 1947 à 1957 : sous l'ardoise, le dôme est désormais une coque de béton."
+  ],
+  "chronologie": [
+   {
+    "date": "1454",
+    "texte": "Découverte de la statuette de la Vierge."
+   },
+   {
+    "date": "1534",
+    "texte": "Début de la chapelle."
+   },
+   {
+    "date": "1614",
+    "texte": "Arrivée des pères de l'Oratoire."
+   },
+   {
+    "date": "1655",
+    "texte": "Début de la rotonde."
+   },
+   {
+    "date": "1696",
+    "texte": "Achèvement de la coupole."
+   },
+   {
+    "date": "1906",
+    "texte": "Classement comme monument historique."
+   },
+   {
+    "date": "1940",
+    "texte": "Bombardements ; restauration jusqu'en 1957."
+   }
+  ],
+  "a_reperer": [
+   "Le dôme, visible de loin en longeant la Loire.",
+   "À l'intérieur, lève la tête : les huit arcades et la coupole.",
+   "Ce qui reste de l'inscription à la gloire de Louis XIV, sur la frise.",
+   "Les vitraux de Max Ingrand, posés après la guerre."
+  ],
+  "sources": [
+   {
+    "titre": "Ville de Saumur — Focus : chapelle royale Notre-Dame des Ardilliers",
+    "url": "https://www.ville-saumur.fr/images/pages/2019/touriste/VAH/ARDILLIERS_BD.pdf"
+   }
+  ],
+  "epoque_img": ""
+ },
+ {
+  "id": "saint-pierre",
+  "nom": "Église Saint-Pierre",
+  "type": "Église",
+  "epoque": "XIIe – XVIIe siècle",
+  "verifie": true,
+  "resume": "L'église du vieux Saumur, au pied du château. Une nef gothique angevine se cache derrière une façade classique.",
+  "histoire": [
+   "Le chœur et le transept datent de la seconde moitié du XIIe siècle, la nef du début du XIIIe. L'église est bâtie sur une petite hauteur, à l'abri des crues de la Loire, au cœur de la ville close.",
+   "En 1673, la façade s'effondre. Elle est reconstruite dans le style classique, ce qui explique le contraste entre l'extérieur et l'intérieur."
+  ],
+  "architecture": [
+   "L'intérieur est un bel exemple de gothique angevin, aussi appelé Plantagenêt : on le reconnaît à ses voûtes très bombées.",
+   "Le chœur garde un bel ensemble de stalles en bois sculpté du XVe siècle. En été, l'église expose des tapisseries du XVIe siècle sur la vie de saint Pierre."
+  ],
+  "anecdotes": [
+   "L'orgue, installé en 1805, vient d'une autre église de Saumur, celle des Cordeliers.",
+   "Tout près, au numéro 7 de la montée du Fort, une maison passe pour avoir inspiré à Balzac celle du père Grandet, dans Eugénie Grandet."
+  ],
+  "chronologie": [
+   {
+    "date": "v. 1150-1200",
+    "texte": "Construction du chœur et du transept."
+   },
+   {
+    "date": "début XIIIe s.",
+    "texte": "Construction de la nef."
+   },
+   {
+    "date": "1673",
+    "texte": "La façade s'effondre ; elle est refaite en style classique."
+   },
+   {
+    "date": "1862",
+    "texte": "Classement comme monument historique."
+   }
+  ],
+  "a_reperer": [
+   "Les voûtes bombées de la nef.",
+   "Les stalles du chœur.",
+   "Sur le côté, rue Basse-Saint-Pierre, le porche roman.",
+   "Sur la place, au numéro 3 bis, la maison à pans de bois du XVIe siècle et ses personnages coiffés de plumes ; au numéro 6, une maison du XVe siècle."
+  ],
+  "sources": [
+   {
+    "titre": "Ville de Saumur — parcours « Ville close »",
+    "url": "https://www.ville-saumur.fr/images/pdf/activite/ville_dart_histoire/ProgrammeParcoursVilleClose.pdf"
+   },
+   {
+    "titre": "Wikipédia — Église Saint-Pierre-du-Marais",
+    "url": "https://fr.wikipedia.org/wiki/%C3%89glise_Saint-Pierre-du-Marais_de_Saumur"
+   }
+  ],
+  "epoque_img": ""
+ },
+ {
+  "id": "nantilly",
+  "nom": "Église Notre-Dame de Nantilly",
+  "type": "Église",
+  "epoque": "XIIe – XVe siècle",
+  "verifie": true,
+  "resume": "Une grande église romane dans le bourg primitif de Saumur, un peu à l'écart du centre. Elle possède une trentaine de tapisseries anciennes.",
+  "histoire": [
+   "La nef est bâtie dans les années 1120, l'abside dans les années 1140, la croisée vers 1170. Nantilly est alors le centre d'un important pèlerinage à la Vierge. Jusqu'à la Révolution, elle reste la seule église paroissiale officielle de la ville.",
+   "En 1470, à la naissance de son fils, le futur Charles VIII, le roi Louis XI ordonne la construction d'un bas-côté gothique."
+  ],
+  "architecture": [
+   "Une large nef romane, sobre et puissante, à laquelle s'ajoute un bas-côté gothique : deux époques se lisent côte à côte.",
+   "Une statue de la Vierge en bois, de la fin du XIIe ou du début du XIIIe siècle, rappelle l'ancien pèlerinage."
+  ],
+  "anecdotes": [
+   "Les tapisseries, tissées entre le XVe et le XVIIIe siècle, sont fragiles : elles ne sont exposées qu'à tour de rôle et pour peu de temps. Celles qui ne montrent pas de sujet religieux sont au château, comme le Bal des Sauvages.",
+   "L'église garde l'épitaphe de Tiphaine, la nourrice du roi René."
+  ],
+  "chronologie": [
+   {
+    "date": "années 1120",
+    "texte": "Construction de la nef."
+   },
+   {
+    "date": "années 1140",
+    "texte": "Construction de l'abside."
+   },
+   {
+    "date": "v. 1170",
+    "texte": "Construction de la croisée."
+   },
+   {
+    "date": "1470",
+    "texte": "Louis XI ordonne le bas-côté gothique."
+   },
+   {
+    "date": "1840",
+    "texte": "Classement comme monument historique."
+   }
+  ],
+  "a_reperer": [
+   "Le contraste entre la nef romane et le bas-côté gothique.",
+   "Les chapiteaux sculptés.",
+   "Les trente stalles du chœur.",
+   "Les tapisseries, si certaines sont exposées le jour de ta visite."
+  ],
+  "sources": [
+   {
+    "titre": "Ville de Saumur — Focus : Notre-Dame de Nantilly",
+    "url": "https://www.ville-saumur.fr/images/pages/2020/Patrimoine_architectural/SAUMUR_VAH_-_Focus_Eglise_Notre_Dame_de_Nantilly_BD.pdf"
+   },
+   {
+    "titre": "Ville de Saumur — parcours « Ville close »",
+    "url": "https://www.ville-saumur.fr/images/pdf/activite/ville_dart_histoire/ProgrammeParcoursVilleClose.pdf"
+   },
+   {
+    "titre": "Château de Saumur — la visite (site officiel)",
+    "url": "https://www.chateau-saumur.fr/en/discover/the-visit"
+   }
+  ],
+  "epoque_img": ""
+ },
+ {
+  "id": "ile-offard",
+  "nom": "Île d'Offard et Maison de la Reine de Sicile",
+  "type": "Quartier",
+  "epoque": "Moyen Âge – XXe siècle",
+  "verifie": true,
+  "resume": "L'île au milieu de la Loire, longtemps la véritable entrée de Saumur. Depuis ses quais, on voit d'un coup le château, l'hôtel de ville et le théâtre.",
+  "histoire": [
+   "Le quartier des Ponts est fait de trois anciennes îles : Offard, Millocheau et l'îlot Censier. Les bras de Loire qui les séparaient ont été comblés aux XVIIIe et XIXe siècles.",
+   "À la libération de Saumur, le 30 août 1944, le quartier est presque entièrement détruit par les bombardements. Il est reconstruit après la guerre, en pierre de tuffeau et en ardoise, autour d'une avenue élargie à 45 mètres."
+  ],
+  "architecture": [
+   "Le manoir dit de la Reine de Sicile a été construit dans la première moitié du XVe siècle, par André Lévesque, pour René d'Anjou. Il est classé monument historique depuis 1912."
+  ],
+  "anecdotes": [
+   "La « reine de Sicile », c'est Yolande d'Aragon, la mère du roi René. Selon l'office de tourisme, elle a rédigé son testament dans ce manoir et y serait morte en 1442.",
+   "L'usine qui fabriquait des masques de carnaval, quai Comte-Lair, fait partie des bâtiments relevés après la guerre."
+  ],
+  "chronologie": [
+   {
+    "date": "v. 1400-1450",
+    "texte": "Construction du manoir dit de la Reine de Sicile."
+   },
+   {
+    "date": "1768",
+    "texte": "Le pont Cessart relie l'île au centre."
+   },
+   {
+    "date": "1912",
+    "texte": "Classement du manoir."
+   },
+   {
+    "date": "1944",
+    "texte": "Le quartier est presque entièrement détruit."
+   },
+   {
+    "date": "1950",
+    "texte": "Fin du pont des Cadets, de l'autre côté de l'île."
+   }
+  ],
+  "a_reperer": [
+   "Le panorama sur la rive sud.",
+   "Le manoir dit de la Reine de Sicile, rue Montcel.",
+   "Les immeubles d'après-guerre, qui reprennent le tuffeau et l'ardoise des maisons anciennes."
+  ],
+  "sources": [
+   {
+    "titre": "Ville de Saumur — la reconstruction des Ponts",
+    "url": "https://www.ville-saumur.fr/images/pdf/activite/ville_dart_histoire/3volets-LesPonts.pdf"
+   },
+   {
+    "titre": "Ville de Saumur — parcours « Ville close »",
+    "url": "https://www.ville-saumur.fr/images/pdf/activite/ville_dart_histoire/ProgrammeParcoursVilleClose.pdf"
+   },
+   {
+    "titre": "Ministère de la Culture — base Mérimée, maison de la Reine de Sicile",
+    "url": "https://pop.culture.gouv.fr/notice/merimee/IA00031755"
+   },
+   {
+    "titre": "Anjou tourisme — château de la Reine de Sicile",
+    "url": "https://www.enpaysdelaloire.com/visites/musees-et-centres-d-interpretation/chateau-musee-anako-de-la-reine-de-sicile"
+   }
+  ],
+  "epoque_img": ""
+ },
+ {
+  "id": "ecole-cavalerie",
+  "nom": "École de cavalerie",
+  "type": "Ensemble militaire",
+  "epoque": "XVIIIe – XIXe siècle",
+  "verifie": true,
+  "resume": "Le grand ensemble militaire de la place du Chardonnet, qui a fait de Saumur la capitale française de l'équitation.",
+  "histoire": [
+   "En 1763, le duc de Choiseul, ministre de Louis XV, réorganise la cavalerie. Une école confiée au corps royal des Carabiniers s'installe à Saumur pour former les officiers de tous les régiments. Elle fonctionne jusqu'en 1788.",
+   "Fin 1814, Louis XVIII crée à Saumur une école d'instruction des troupes à cheval. En déclin après 1822, elle est relancée en 1825 par Charles X sous le nom d'École royale de cavalerie. Après la disparition de l'école de Versailles, en 1830, Saumur est la seule à transmettre la tradition équestre française.",
+   "Le char a remplacé le cheval : l'école forme aujourd'hui les cadres de la cavalerie blindée."
+  ],
+  "architecture": [
+   "La caserne des Carabiniers est bâtie à partir de 1767 sur un plan en H très strict. Elle commande tout le reste : la place, dans son axe vers la Loire, puis les manèges et les écuries construits autour au XIXe siècle."
+  ],
+  "anecdotes": [
+   "Les 19 et 20 juin 1940, les élèves de l'école, avec très peu d'armes et une formation inachevée, défendent la Loire entre Gennes et Montsoreau. On les appelle depuis les « cadets de Saumur »."
+  ],
+  "chronologie": [
+   {
+    "date": "1763",
+    "texte": "Choiseul installe les Carabiniers à Saumur."
+   },
+   {
+    "date": "1767",
+    "texte": "Début de la caserne."
+   },
+   {
+    "date": "1814",
+    "texte": "Louis XVIII crée une nouvelle école."
+   },
+   {
+    "date": "1825",
+    "texte": "École royale de cavalerie."
+   },
+   {
+    "date": "1828",
+    "texte": "Premier carrousel."
+   },
+   {
+    "date": "1940",
+    "texte": "Combats des cadets de Saumur."
+   },
+   {
+    "date": "1971",
+    "texte": "Première protection au titre des monuments historiques."
+   }
+  ],
+  "a_reperer": [
+   "La place du Chardonnet, ancien champ de manœuvre.",
+   "La caserne, avec ses façades toutes semblables.",
+   "Le manège des Écuyers, commencé en 1767.",
+   "Le musée de la Cavalerie, dans les anciennes écuries du Cadre noir."
+  ],
+  "sources": [
+   {
+    "titre": "Ministère des Armées — Écoles militaires de Saumur",
+    "url": "https://www.defense.gouv.fr/terre/unites-larmee-terre/nos-brigades/com-pole-formation-pform/ecoles-militaires-saumur"
+   },
+   {
+    "titre": "Monumentum — École de cavalerie de Saumur",
+    "url": "https://monumentum.fr/monument-historique/pa00109304/saumur-ecole-de-cavalerie-de-saumur-quartier-chardonnet"
+   },
+   {
+    "titre": "Ville de Saumur — les musées de Saumur",
+    "url": "https://www.ville-saumur.fr/images/pdf/activite/ville_dart_histoire/Depliant_Musees_de_Saumur.pdf"
+   },
+   {
+    "titre": "Ville de Saumur — la bataille des Cadets",
+    "url": "https://www.ville-saumur.fr/images/pages/2020/Patrimoine_architectural/brochure_Cadets_saumur_9_juin_2020.pdf"
+   },
+   {
+    "titre": "Wikipédia — Cadre noir",
+    "url": "https://fr.wikipedia.org/wiki/Cadre_noir"
+   }
+  ],
+  "epoque_img": ""
+ },
+ {
+  "id": "cadre-noir",
+  "nom": "Cadre noir de Saumur",
+  "type": "École d'équitation",
+  "epoque": "XIXe siècle – aujourd'hui",
+  "verifie": true,
+  "resume": "Les écuyers en tenue noire, héritiers de l'équitation militaire française. Ils enseignent et se produisent à Saint-Hilaire-Saint-Florent, hors du centre.",
+  "histoire": [
+   "Après les guerres de Napoléon, la cavalerie française manque de bons cavaliers. À Saumur, l'armée réunit de grands maîtres d'équitation civils, venus notamment du manège de Versailles. En 1825, c'est la naissance du Cadre noir.",
+   "En 1972, un décret crée l'École nationale d'équitation. Les écuyers du Cadre noir en deviennent les professeurs, et passent du monde militaire au monde civil. L'école s'installe à Terrefort, sur les hauteurs de Saumur, où les travaux commencent en 1974."
+  ],
+  "architecture": [
+   "Le premier ensemble, bâti de 1974 à 1976, suit une courbe dans le paysage : quatre unités d'écuries pour 480 chevaux, chacune avec son manège en bois.",
+   "Le Grand Manège, où le Cadre noir se présente au public, a été inauguré en 1984. L'ensemble porte le label « Architecture contemporaine remarquable »."
+  ],
+  "anecdotes": [
+   "Le Cadre noir n'a pas toujours été noir : jusqu'en 1898, la tenue des écuyers était bleue.",
+   "Deux femmes y entrent pour la première fois en 1984.",
+   "L'équitation de tradition française, que le Cadre noir est le plus connu à pratiquer, est inscrite depuis 2011 au patrimoine culturel immatériel de l'UNESCO."
+  ],
+  "chronologie": [
+   {
+    "date": "1825",
+    "texte": "Naissance du Cadre noir, à l'École de cavalerie."
+   },
+   {
+    "date": "1828",
+    "texte": "Premier carrousel."
+   },
+   {
+    "date": "1898",
+    "texte": "Le noir remplace le bleu."
+   },
+   {
+    "date": "1972",
+    "texte": "Création de l'École nationale d'équitation."
+   },
+   {
+    "date": "1984",
+    "texte": "Inauguration du Grand Manège."
+   },
+   {
+    "date": "2011",
+    "texte": "Inscription de l'équitation de tradition française à l'UNESCO."
+   }
+  ],
+  "a_reperer": [
+   "La tenue noire et le bicorne, surnommé « lampion ».",
+   "La courbette : le cheval se dresse sur ses postérieurs.",
+   "La croupade : une ruade, jambes arrière tendues.",
+   "La cabriole : les deux presque en même temps."
+  ],
+  "sources": [
+   {
+    "titre": "Ifce — histoire du Cadre noir",
+    "url": "https://www.ifce.fr/en/cadre-noir/the-cadre-noir/the-history/"
+   },
+   {
+    "titre": "Ministère de la Culture — base Mérimée, Institut français du cheval et de l'équitation",
+    "url": "https://pop.culture.gouv.fr/notice/merimee/ACR0002051"
+   },
+   {
+    "titre": "Wikipédia — Cadre noir",
+    "url": "https://fr.wikipedia.org/wiki/Cadre_noir"
+   }
+  ],
+  "epoque_img": ""
+ },
+ {
+  "id": "musee-blindes",
+  "nom": "Musée des Blindés",
+  "type": "Musée",
+  "epoque": "Fondé en 1977",
+  "verifie": true,
+  "resume": "L'une des plus grandes collections de chars et de véhicules blindés au monde. C'est la suite mécanique de la tradition de cavalerie de Saumur.",
+  "histoire": [
+   "Le musée naît en 1977 dans l'enceinte de l'école des blindés, à l'initiative du colonel Michel Aubry. La collection sert d'abord à instruire les élèves, puis s'ouvre au public dans les années 1980.",
+   "Dispersée sur plusieurs sites, elle est réunie dans les années 1990 dans les bâtiments actuels, une ancienne usine de tabac de 22 000 mètres carrés.",
+   "Le musée possède plus de 800 engins, de 1917 à aujourd'hui. Il en expose plus de 200, et beaucoup roulent encore."
+  ],
+  "architecture": [
+   "Les anciennes halles d'usine sont divisées en salles : la Première Guerre mondiale, la campagne de France de 1940, les Alliés, les Allemands, le pacte de Varsovie, les curiosités…"
+  ],
+  "anecdotes": [
+   "Le musée porte aussi le nom du général Estienne, surnommé le « père des chars ».",
+   "Parmi les chars allemands, un Tigre royal de 70 tonnes. Un Tigre I a aussi été remis en état : selon le musée, c'est le deuxième au monde à rouler de nouveau."
+  ],
+  "chronologie": [
+   {
+    "date": "1977",
+    "texte": "Création du musée."
+   },
+   {
+    "date": "années 1980",
+    "texte": "Ouverture au public."
+   },
+   {
+    "date": "années 1990",
+    "texte": "Installation dans l'ancienne usine de tabac."
+   }
+  ],
+  "a_reperer": [
+   "Le Renault FT de la Première Guerre mondiale.",
+   "Le char SOMUA et le B1 bis, les chars français de 1940.",
+   "Le Tigre royal.",
+   "La salle des curiosités."
+  ],
+  "sources": [
+   {
+    "titre": "Musée des Blindés — site officiel",
+    "url": "https://museedesblindes.fr/"
+   },
+   {
+    "titre": "Ministère des Armées — Chemins de mémoire",
+    "url": "https://www.defense.gouv.fr/chemins-memoire/tourisme-memoire/lieux-memoire/musees-du-ministere-armees-anciens-combattants/musee-blindes"
+   },
+   {
+    "titre": "Ville de Saumur — les musées de Saumur",
+    "url": "https://www.ville-saumur.fr/images/pdf/activite/ville_dart_histoire/Depliant_Musees_de_Saumur.pdf"
+   }
+  ],
+  "epoque_img": ""
+ },
+ {
+  "id": "dolmen-bagneux",
+  "nom": "Dolmen de Bagneux",
+  "type": "Mégalithe",
+  "epoque": "Néolithique",
+  "verifie": true,
+  "resume": "Souvent présenté comme le plus grand dolmen de France, dans le quartier de Bagneux. Une chambre de pierre géante, vieille d'environ cinq mille ans.",
+  "histoire": [
+   "Le dolmen est élevé au Néolithique, sans doute vers 3000 avant notre ère. Il servait très probablement de tombe collective. Il était à l'origine recouvert d'une butte de terre et de pierres, dont on voyait encore des restes en 1847.",
+   "Il est fouillé en 1775, sans que l'on y trouve rien, puis décrit pour la première fois en 1812 par l'historien saumurois Jean-François Bodin."
+  ],
+  "architecture": [
+   "C'est un dolmen de type angevin : une grande chambre, précédée d'une entrée plus basse et plus étroite, le portique. La chambre mesure 17,30 mètres de long et jusqu'à 5,40 mètres de large.",
+   "Quatre grandes dalles dressées de chaque côté portent quatre tables de pierre. La plus grande, au fond, est fendue. Le grès vient des hauteurs voisines : il a suffi de le traîner sur 200 à 400 mètres."
+  ],
+  "anecdotes": [
+   "On a longtemps attribué ce monument aux fées, aux druides ou aux Goths. On l'appelle aussi la Grande Pierre couverte, ou la Roche aux Fées.",
+   "Le dolmen est sur un terrain privé et l'entrée est payante. Vérifie les horaires avant de venir."
+  ],
+  "chronologie": [
+   {
+    "date": "v. 3000 av. J.-C.",
+    "texte": "Construction du dolmen."
+   },
+   {
+    "date": "1775",
+    "texte": "Première fouille connue."
+   },
+   {
+    "date": "1812",
+    "texte": "Première description, par Bodin."
+   },
+   {
+    "date": "1889",
+    "texte": "Classement comme monument historique."
+   }
+  ],
+  "a_reperer": [
+   "La taille des tables de pierre, vues de l'intérieur.",
+   "La fente de la dernière table, la plus grande.",
+   "À l'entrée, la dalle de droite, plus mince : elle n'est pas d'origine."
+  ],
+  "sources": [
+   {
+    "titre": "Wikipédia — Dolmen de Bagneux (d'après Michel Gruet, Mégalithes en Anjou)",
+    "url": "https://fr.wikipedia.org/wiki/Dolmen_de_Bagneux"
+   },
+   {
+    "titre": "Ministère de la Culture — base Mérimée",
+    "url": "https://pop.culture.gouv.fr/notice/merimee/PA00109303"
+   },
+   {
+    "titre": "Office de tourisme de Saumur — Dolmen de Bagneux",
+    "url": "https://www.ot-saumur.fr/en/chips/bagneux-dolmen-5376808/"
+   }
+  ],
+  "epoque_img": ""
+ }
+]
