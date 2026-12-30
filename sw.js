@@ -12,5 +12,7 @@ self.addEventListener('fetch', (e) => {
   // « no-cache » : le navigateur redemande si le fichier a changé, sinon une nouvelle version resterait mélangée à l'ancienne.
   const reseau = () => fetch(e.request, carte ? {} : { cache: 'no-cache' }).then((r) => { if (r.ok) { const d = r.clone(); caches.open(carte ? CARTES : APPLI).then((c) => c.put(u.origin + u.pathname, d)); } return r; });
   // Les fichiers de carte sont gros et ne changent pas : la copie d'abord.
-  e.respondWith(carte ? copie().then((r) => r || reseau()) : reseau().catch(() => copie().then((r) => r || caches.match('./'))));
+  if (carte) { e.respondWith(copie().then((r) => r || reseau())); return; }
+  // Hors réseau, ou site en panne (réponse d'erreur) : la copie gardée dans le téléphone.
+  e.respondWith(reseau().then((r) => (r.ok ? r : copie().then((c) => c || r)), () => copie().then((r) => r || caches.match('./'))));
 });
