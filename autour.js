@@ -32,7 +32,7 @@ const phraseDistance = (l) => (A.pos ? 'À ' + enClair(metres(A.pos, [l.lat, l.l
 /* ---------- lieux : les trois listes sont chargées ensemble, la carte n'attend pas ---------- */
 async function chargerLieux(premiere) {
   const faits = await Promise.all(VILLES.map(async (v) => {
-    const d = await fetch(`data/lieux/${v.id}.json?v=0.13`).then((r) => { if (!r.ok) throw new Error(v.id); return r.json(); }).catch(() => null);
+    const d = await fetch(`data/lieux/${v.id}.json?v=0.14`).then((r) => { if (!r.ok) throw new Error(v.id); return r.json(); }).catch(() => null);
     if (!d) return false;
     d.lieux.forEach((l) => { l.v = v.id; A.index.set(l.id, l); }); v.nombre = d.lieux.length; v.connus = d.connus || [];
     return true;

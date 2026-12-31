@@ -1,4 +1,4 @@
-// Appli Saumur v0.13, interface. Carte et lieux proches : autour.js et fond.js. Prise de photo : appareil.js. Carnet, points et dates : carnet.js. Régions : pays.js.
+// Appli Saumur v0.14, interface. Carte et lieux proches : autour.js et fond.js. Prise de photo : appareil.js. Carnet, points et dates : carnet.js. Régions : pays.js.
 // La même page marche à deux endroits :
 //   - sur son adresse web (GitHub Pages) : position du téléphone, carnet de photos, points ; un bouton ouvre la page Claude pour reconnaître un monument ;
 //   - publiée comme page privée Claude : la photo est lue par Claude, avec l'abonnement de la personne connectée, sans clé API ;
@@ -203,7 +203,7 @@ async function brancherMemoire() {
   }, () => {});
 }
 
-/* ---------- audio : voix de Claude si elle est offerte, sinon voix du navigateur ---------- */
+/* ---------- audio : voix enregistrée de la fiche, sinon voix de Claude si elle est offerte, sinon voix du téléphone ---------- */
 const ORDINAUX = ['', 'premier', 'deuxième', 'troisième', 'quatrième', 'cinquième', 'sixième', 'septième', 'huitième', 'neuvième', 'dixième', 'onzième', 'douzième', 'treizième', 'quatorzième', 'quinzième', 'seizième', 'dix-septième', 'dix-huitième', 'dix-neuvième', 'vingtième', 'vingt et unième'];
 function aDire(t) {
   const val = { I: 1, V: 5, X: 10 };
@@ -221,7 +221,7 @@ async function parler(textes) {
     try { await voix.speak(textes.map((text) => ({ text })), { language: 'fr' }); return fini(); }
     catch (e) { if (moi !== lecture || !['not_granted', 'capability_disabled', 'upstream_error', 'invalid_request'].includes(e && e.code)) return fini(); }
   }
-  if (!('speechSynthesis' in window)) return fini();
+  if (!('speechSynthesis' in window) || typeof SpeechSynthesisUtterance === 'undefined') return fini();
   speechSynthesis.cancel();
   textes.forEach((t, i) => {
     const u = new SpeechSynthesisUtterance(t); u.lang = 'fr-FR'; u.rate = 0.95;
@@ -229,19 +229,48 @@ async function parler(textes) {
     speechSynthesis.speak(u);
   });
 }
+// Voix enregistrée : un fichier par fiche, rangé dans l'appli. Demandé dès l'ouverture de la fiche, il part au premier appui et reste dans le téléphone.
+let son = null;
+function preparerVoix(m) {
+  if (!m.voix || (son && son.id === m.id)) return;
+  if (son && son.blob) URL.revokeObjectURL(son.blob);
+  const s = son = { id: m.id, a: new Audio(), url: 'voix/' + m.voix, blob: '' }; s.a.preload = 'none';
+  fetch(s.url).then((r) => (r.ok ? r.blob() : Promise.reject(new Error(r.status)))).then((b) => { if (son === s) s.blob = URL.createObjectURL(b); }).catch(() => { /* pas de réseau : la voix du téléphone prendra la suite */ });
+}
+function ecouter(m, textes) {
+  preparerVoix(m);
+  const moi = ++lecture, a = son.a;
+  // L'adresse du fichier d'abord, la copie gardée ensuite (Safari refuse parfois de lire une copie), la voix du téléphone en dernier.
+  const pistes = (navigator.onLine === false ? [son.blob, son.url] : [son.url, son.blob]).filter(Boolean);
+  const suivante = () => {
+    if (moi !== lecture) return;
+    if (!pistes.length) { a.onerror = null; a.removeAttribute('src'); parler(textes); return; }
+    a.src = pistes.shift(); jouer();
+  };
+  const jouer = () => {
+    let vu = false; const rate = () => { if (!vu) { vu = true; suivante(); } };
+    a.onerror = rate; a.play().catch((e) => { if (e && e.name !== 'AbortError') rate(); });
+  };
+  S.audio = true; majAudio();
+  a.onended = () => { if (moi === lecture) { S.audio = false; majAudio(); } };
+  if (a.src && !a.error) jouer(); else suivante(); // déjà commencée : elle reprend où elle s'était arrêtée
+}
+const enPause = () => !!son && (route().fiche || {}).id === son.id && son.a.currentTime > 1 && !son.a.ended;
 function stopAudio() {
   lecture++; S.audio = false;
+  if (son) son.a.pause();
   if (voix) try { voix.stop(); } catch (e) { /* rien ne jouait */ }
   if ('speechSynthesis' in window) speechSynthesis.cancel();
 }
 function basculerAudio(m) {
   if (S.audio) { stopAudio(); majAudio(); return; }
-  parler([m.nom + '.', m.resume, ...m.histoire, ...m.architecture, ...m.anecdotes].filter(Boolean).map(aDire));
+  const textes = [m.nom + '.', m.resume, ...m.histoire, ...m.architecture, ...m.anecdotes].filter(Boolean).map(aDire);
+  if (m.voix) ecouter(m, textes); else parler(textes);
 }
 function majAudio() {
   const b = document.getElementById('lire'); if (!b) return;
   b.textContent = S.audio ? '■' : '▶'; b.setAttribute('aria-label', S.audio ? 'Arrêter la lecture' : 'Écouter la fiche');
-  document.getElementById('lire-t').textContent = S.audio ? 'Lecture en cours…' : 'Écouter la fiche';
+  document.getElementById('lire-t').textContent = S.audio ? 'Lecture en cours…' : enPause() ? 'Reprendre la lecture' : 'Écouter la fiche';
 }
 
 /* ---------- vues ---------- */
@@ -310,7 +339,8 @@ function vFiche(r) {
   out.push(el('div', { class: 'stack', style: 'gap:6px' }, el('div', { class: 'over', text: m.epoque }), el('h1', { text: m.nom }), el('div', { class: 'mute', text: m.resume })));
   const ici = lieuParId(m.id);
   if (ici) out.push(ajoutCarnet(ici), el('div', { class: 'stack' }, el('div', { class: 'small mute', text: phraseDistance(ici) }), el('div', { class: 'duo' }, itineraire(ici), el('button', { class: 'btn ghost', onclick: () => surLaCarte(ici), text: 'Voir sur la carte' }))));
-  if (audioPossible()) out.push(el('div', { class: 'audio' }, el('button', { id: 'lire', 'aria-label': 'Écouter la fiche', onclick: () => basculerAudio(m), text: '▶' }), el('div', { class: 'bold', id: 'lire-t', text: 'Écouter la fiche' })));
+  preparerVoix(m);
+  if (audioPossible() || m.voix) out.push(el('div', { class: 'audio' }, el('button', { id: 'lire', 'aria-label': 'Écouter la fiche', onclick: () => basculerAudio(m), text: '▶' }), el('div', { class: 'bold', id: 'lire-t', text: 'Écouter la fiche' })));
   const corps = el('div', { class: 'stack', style: 'gap:14px' });
   const onglets = () => corps.replaceChildren(
     el('div', { class: 'tabs3' }, [['histoire', 'Histoire'], ['architecture', 'Architecture'], ['anecdotes', 'Anecdotes']].map((t) => el('button', { 'aria-pressed': String(S.tab === t[0]), onclick: () => { S.tab = t[0]; onglets(); }, text: t[1] }))),
@@ -356,7 +386,7 @@ function rendre() {
   app.replaceChildren(...{ accueil: vAutour, photo: vPhoto, fiche: vFiche, parcours: vParcours, pres: vPres, carnet: vCarnet, prise: vPrise, pays: vPays }[r.vue](r).flat().filter(Boolean));
   if (r.vue === 'accueil') { majInstaller(); carteAffichee(); majAccueil(); }
   majBlason();
-  if (S.audio) majAudio();
+  if (S.audio || enPause()) majAudio();
   document.querySelectorAll('nav a').forEach((a) => {
     if (a.dataset.v === (r.de || r.vue)) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current');
   });
@@ -369,7 +399,7 @@ document.getElementById('copie').addEventListener('change', (e) => { const f = e
   try {
     const lire = (f) => fetch(f).then((r) => { if (!r.ok) throw new Error(f); return r.json(); });
     let fiches, cartes;
-    [PARCOURS, VILLES, DATES, PAYS, CONTOURS, cartes, ...fiches] = await Promise.all(['parcours', 'villes', 'dates', 'pays', 'contours', 'carte', 'monuments', 'fiches-paris', 'fiches-nantes'].map((f) => lire('data/' + f + '.json?v=0.13')));
+    [PARCOURS, VILLES, DATES, PAYS, CONTOURS, cartes, ...fiches] = await Promise.all(['parcours', 'villes', 'dates', 'pays', 'contours', 'carte', 'monuments', 'fiches-paris', 'fiches-nantes'].map((f) => lire('data/' + f + '.json?v=0.14')));
     MONUMENTS = fiches.flat(); CARTES = new Set(cartes);
     // La carte d'abord ; les listes de lieux et le carnet arrivent pendant qu'elle se dessine.
     const lieux = chargerLieux(true), carnet = Carnet.ouvrir(); creerCarte(); positionAuDepart(true); await Promise.all([lieux, carnet]); majEpingles();
