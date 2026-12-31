@@ -32,7 +32,7 @@ const phraseDistance = (l) => (A.pos ? 'À ' + enClair(metres(A.pos, [l.lat, l.l
 /* ---------- lieux : les trois listes sont chargées ensemble, la carte n'attend pas ---------- */
 async function chargerLieux(premiere) {
   const faits = await Promise.all(VILLES.map(async (v) => {
-    const d = await fetch(`data/lieux/${v.id}.json?v=0.14`).then((r) => { if (!r.ok) throw new Error(v.id); return r.json(); }).catch(() => null);
+    const d = await fetch(`data/lieux/${v.id}.json?v=0.15`).then((r) => { if (!r.ok) throw new Error(v.id); return r.json(); }).catch(() => null);
     if (!d) return false;
     d.lieux.forEach((l) => { l.v = v.id; A.index.set(l.id, l); }); v.nombre = d.lieux.length; v.connus = d.connus || [];
     return true;
@@ -205,15 +205,16 @@ function creerCarte() {
     map.addSource('contour', { type: 'geojson', data: points([]) });
     map.addLayer({ id: 'contour-halo', type: 'line', source: 'contour', layout: { 'line-join': 'round', 'line-cap': 'round' }, paint: { 'line-color': '#F2B84B', 'line-opacity': 0.55, 'line-width': ['interpolate', ['linear'], ['zoom'], 5, 5, 9, 11, 14, 18] } }, 'f-nom-eau');
     map.addLayer({ id: 'contour', type: 'line', source: 'contour', layout: { 'line-join': 'round', 'line-cap': 'round' }, paint: { 'line-color': '#8E1F2B', 'line-width': ['interpolate', ['linear'], ['zoom'], 5, 1.8, 9, 3.4, 14, 5] } }, 'f-nom-eau');
-    A.prete = true; majContour(); majEpingles(); if (memo('rues') === 'oui' && !dansClaude) ruesDehors(map); majRues();
+    couchesTrajet(map); A.prete = true; majContour(); majEpingles(); if (memo('rues') === 'oui' && !dansClaude) ruesDehors(map); majRues();
   });
   map.on('click', (e) => {
     if (!A.prete) return;
-    const d = 14, f = map.queryRenderedFeatures([[e.point.x - d, e.point.y - d], [e.point.x + d, e.point.y + d]], { layers: ['ors', 'points', 'grappes', 'villes'] }).sort((a, b) => ecart(a, e.point) - ecart(b, e.point))[0];
+    const d = 14, f = map.queryRenderedFeatures([[e.point.x - d, e.point.y - d], [e.point.x + d, e.point.y + d]], { layers: ['etapes', 'ors', 'points', 'grappes', 'villes'] }).sort((a, b) => ecart(a, e.point) - ecart(b, e.point))[0];
     if (!f && A.pos && A.etat === 'ok') { fermerBulle(); return; } // position connue : rien à placer à la main
     if (!f) { ouvrirBulle(e.lngLat.lng, e.lngLat.lat, el('button', { class: 'btn', onclick: () => meMettreIci(e.lngLat.lat, e.lngLat.lng), text: 'Je suis ici' })); return; }
     const [lon2, lat2] = f.geometry.coordinates;
-    if (f.layer.id === 'villes') allerVille(VILLES.find((v) => v.id === f.properties.id));
+    if (f.layer.id === 'etapes') ouvrirBulle(lon2, lat2, bulleEtape(f.properties.i), 18);
+    else if (f.layer.id === 'villes') allerVille(VILLES.find((v) => v.id === f.properties.id));
     else if (f.layer.id === 'grappes') map.getSource('lieux').getClusterExpansionZoom(f.properties.cluster_id).then((z) => { A.suivre = A.ouverture = false; map.easeTo({ center: [lon2, lat2], zoom: Math.min(z + 0.3, 17) }); }).catch(() => {});
     else ouvrirBulle(lon2, lat2, bulle(lieuParId(f.properties.id)), 14);
   });
@@ -253,12 +254,13 @@ function carteAffichee() {
   majBlason(); majBoussole();
   if (!A.vise) return;
   const l = A.vise; A.vise = null; scrollTo(0, 0);
+  if (l.cadre) { cadrer(l.cadre); return; }
   A.map.jumpTo({ center: [l.lon, l.lat], zoom: l.zoom || 17 }); if (l.id) ouvrirBulle(l.lon, l.lat, bulle(l), 14); else fermerBulle();
 }
 
 /* ---------- textes et liste ---------- */
 function majEtat() {
-  majCible();
+  majCible(); majSuivi();
   const z = document.getElementById('etat'); if (!z) return;
   const ailleurs = regardeAilleurs(), v = villeIci(), proches = !ailleurs && v ? A.lieux.filter((l) => distance(l) <= 500).length : 0;
   document.getElementById('titre').textContent = A.pos && !ailleurs ? 'Autour de toi' : v ? v.nom : 'Explorer';
@@ -307,7 +309,7 @@ function vAutour() {
   }, text: t })));
   return [
     // L'état passe sous la carte : au-dessus, il la ferait bouger sous le doigt en changeant de longueur.
-    entete('Autour de toi', 'titre', NOM), A.boite, el('div', { id: 'etat', class: 'stack' }), el('div', { id: 'jour' }), ...boutonsPhoto(), el('div', { id: 'installer' }), puces,
+    entete('Autour de toi', 'titre', NOM), A.boite, el('div', { id: 'suivi' }), el('div', { id: 'etat', class: 'stack' }), el('div', { id: 'jour' }), ...boutonsPhoto(), el('div', { id: 'installer' }), puces,
     el('div', { class: 'stack' }, el('div', { class: 'mute small', id: 'compte' }), el('div', { class: 'stack', id: 'liste' })),
   ];
 }

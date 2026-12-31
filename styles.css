@@ -200,3 +200,19 @@ summary{min-height:32px;cursor:pointer;color:var(--gold);font-weight:600}
 .villes3 button[aria-pressed=true]{border-color:var(--gold);background:var(--card)}
 .champ,.jourphoto input{width:100%;min-height:48px;padding:0 14px;border:1px solid var(--line);border-radius:14px;background:var(--card);color:var(--ink);font:inherit;font-size:16px}
 .jourphoto{display:flex;flex-direction:column;gap:6px}
+
+/* v0.15 : parcours suivi sur la carte. Le panneau est sous la carte ; en plein écran, il se pose au-dessus de la barre du bas et la carte s'arrête à lui */
+#suivi:empty{display:none}
+#suivi{margin:-22px -20px 0}
+.suivi{padding:14px 20px 16px;background:var(--card);display:flex;flex-direction:column;gap:12px}
+.suivi-haut{display:flex;align-items:flex-start;gap:12px}
+.suivi-haut h2{margin:2px 0}
+.suivi-haut .la{color:var(--gold);font-weight:600}
+.suivi .back{background:var(--chip);font-size:16px;flex:none}
+.suivi-bas{display:grid;grid-template-columns:48px minmax(0,1.4fr) minmax(0,1fr);gap:8px}
+.suivi-bas .btn{min-height:48px;padding:0 8px;font-size:15px}
+.suivi-bas .btn.ghost{border-color:#46557C}
+.btn:disabled{opacity:.35;cursor:default}
+.carte-pleine #suivi{position:fixed;left:0;right:0;bottom:calc(65px + env(safe-area-inset-bottom));margin:0;z-index:4}
+.carte-pleine.en-parcours #carte{bottom:calc(65px + env(safe-area-inset-bottom) + var(--suivi,0px))}
+.pc.ici{box-shadow:0 0 0 2px var(--gold)}

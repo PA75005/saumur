@@ -1,4 +1,4 @@
-// Appli Saumur v0.14, interface. Carte et lieux proches : autour.js et fond.js. Prise de photo : appareil.js. Carnet, points et dates : carnet.js. Régions : pays.js.
+// Appli Saumur v0.15, interface. Carte et lieux proches : autour.js et fond.js. Prise de photo : appareil.js. Carnet, points et dates : carnet.js. Régions : pays.js. Parcours suivi sur la carte : suivi.js.
 // La même page marche à deux endroits :
 //   - sur son adresse web (GitHub Pages) : position du téléphone, carnet de photos, points ; un bouton ouvre la page Claude pour reconnaître un monument ;
 //   - publiée comme page privée Claude : la photo est lue par Claude, avec l'abonnement de la personne connectée, sans clé API ;
@@ -360,25 +360,10 @@ function vFiche(r) {
   if (r.de === 'parcours') {
     const suivant = PARCOURS[r.pi].etapes[r.si + 1];
     out.push(suivant
-      ? el('button', { class: 'btn', onclick: () => aller('etape-' + (r.pi + 1) + '-' + (r.si + 2)), text: 'Étape suivante : ' + parId(suivant.id).nom })
-      : el('button', { class: 'btn', onclick: () => aller('parcours'), text: 'Parcours terminé' }));
+      ? el('div', { class: 'stack' }, el('button', { class: 'btn', onclick: () => suivre(r.pi, r.si + 1), text: 'Aller à l’étape suivante : ' + parId(suivant.id).nom }), el('button', { class: 'btn ghost', onclick: () => aller('etape-' + (r.pi + 1) + '-' + (r.si + 2)), text: 'Lire sa fiche tout de suite' }))
+      : el('button', { class: 'btn', onclick: () => { quitterSuivi(); aller('parcours'); }, text: 'Parcours terminé' }));
   }
   return out;
-}
-// Longueur d'un parcours : les étapes reliées en ligne droite, donc un minimum. Vide si une étape n'a pas de position.
-function auMoins(p) {
-  const pts = p.etapes.map((e) => lieuParId(e.id)); if (pts.some((l) => !l)) return '';
-  const m = pts.slice(1).reduce((t, l, i) => t + metres([pts[i].lat, pts[i].lon], [l.lat, l.lon]), 0);
-  return 'au moins ' + (Math.floor(m / 100) / 10).toLocaleString('fr-FR') + ' km';
-}
-function vParcours() {
-  // La ville où l'on est d'abord, puis les autres, de la plus proche à la plus lointaine.
-  const villes = VILLES.slice().sort((a, b) => metres(repere(), a.centre) - metres(repere(), b.centre));
-  return [el('div', { class: 'stack', style: 'gap:6px' }, entete('Parcours'), el('div', { class: 'mute', text: 'Des balades guidées, avec la fiche audio à chaque étape.' })),
-    villes.map((v) => [el('div', { class: 'ville-parcours' }, blason(v.id, 30), el('h2', { text: v.nom })),
-      PARCOURS.map((p, pi) => (p.ville !== v.id ? null : el('div', { class: 'pc' }, el('div', {}, el('div', { class: 'over', text: [p.etapes.length + ' étapes', auMoins(p), p.mode].filter(Boolean).join(' · ') }), el('h2', { style: 'margin-top:4px', text: p.titre })),
-        el('div', { class: 'stack', style: 'gap:12px' }, p.etapes.map((e, si) => el('button', { class: 'step', onclick: () => aller('etape-' + (pi + 1) + '-' + (si + 1)) }, el('i', { text: String(si + 1) }), el('div', { class: 'grow' }, el('div', { class: 'bold', text: parId(e.id).nom }), el('div', { class: 'mute small', text: e.note }))))),
-        el('button', { class: 'btn', onclick: () => aller('etape-' + (pi + 1) + '-1'), text: 'Démarrer le parcours' }))))])].flat(3);
 }
 function rendre() {
   if (!S.pret) return; // les fiches ne sont pas encore là
@@ -399,8 +384,8 @@ document.getElementById('copie').addEventListener('change', (e) => { const f = e
   try {
     const lire = (f) => fetch(f).then((r) => { if (!r.ok) throw new Error(f); return r.json(); });
     let fiches, cartes;
-    [PARCOURS, VILLES, DATES, PAYS, CONTOURS, cartes, ...fiches] = await Promise.all(['parcours', 'villes', 'dates', 'pays', 'contours', 'carte', 'monuments', 'fiches-paris', 'fiches-nantes'].map((f) => lire('data/' + f + '.json?v=0.14')));
-    MONUMENTS = fiches.flat(); CARTES = new Set(cartes);
+    [PARCOURS, TRAJETS, VILLES, DATES, PAYS, CONTOURS, cartes, ...fiches] = await Promise.all(['parcours', 'trajets', 'villes', 'dates', 'pays', 'contours', 'carte', 'monuments', 'fiches-paris', 'fiches-nantes'].map((f) => lire('data/' + f + '.json?v=0.15')));
+    MONUMENTS = fiches.flat(); CARTES = new Set(cartes); reprendreSuivi();
     // La carte d'abord ; les listes de lieux et le carnet arrivent pendant qu'elle se dessine.
     const lieux = chargerLieux(true), carnet = Carnet.ouvrir(); creerCarte(); positionAuDepart(true); await Promise.all([lieux, carnet]); majEpingles();
   } catch (e) {
